@@ -1,0 +1,5 @@
+{
+  "name": "ApexData Racing Analytics",
+  "description": "A comprehensive telemetry analysis platform for racing simulators, featuring session tracking, lap time analysis, and data visualization.",
+  "requestFramePermissions": []
+}
